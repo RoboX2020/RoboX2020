@@ -43,6 +43,8 @@ More at [prajvalarora.com](https://www.prajvalarora.com).
 <img src="https://github-readme-stats.vercel.app/api?username=RoboX2020&show_icons=true&hide_border=true&disable_animations=true&bg_color=16181b&title_color=d4af37&text_color=f1e6c8&icon_color=d4af37" height="165" alt="GitHub stats">
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RoboX2020&layout=compact&hide_border=true&disable_animations=true&bg_color=16181b&title_color=d4af37&text_color=f1e6c8" height="165" alt="Top languages">
 
+<a href="https://git-wrapped.com/profiles/RoboX2020"><img src="assets/17-wrapped-2026.png" width="640" alt="My 2026 GitHub Wrapped"></a>
+
 </div>
 
 <details>
