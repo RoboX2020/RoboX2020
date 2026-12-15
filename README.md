@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/9-pixels.svg" alt="Prajval Arora - robotics, autonomy, sim-to-real" width="100%">
+  <img src="assets/18-contrib-hero.svg" alt="Prajval Arora - animated contribution-square profile card" width="100%">
 </div>
 
 <div align="center">
@@ -8,7 +8,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-16181b?style=for-the-badge&logo=linkedin&logoColor=d4af37)](https://www.linkedin.com/in/prajvalarora)
 [![Email](https://img.shields.io/badge/Say_hi-16181b?style=for-the-badge&logo=gmail&logoColor=d4af37)](mailto:prajval.2029@gmail.com)
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=D4AF37&center=true&vCenter=true&width=700&lines=Robotics+%26+Autonomous+Systems+%40+ASU;Building+things+people+have+never+seen.;Sim-to-real+is+the+whole+game.;Listening+to+good+music." alt="Typing SVG" /></a>
+
 
 </div>
 
