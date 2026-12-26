@@ -8,6 +8,10 @@ Robotics and Autonomous Systems sophomore at Arizona State University. I build r
 
 [prajvalarora.com](https://www.prajvalarora.com) · [LinkedIn](https://www.linkedin.com/in/prajvalarora) · [Email](mailto:prajval.2029@gmail.com)
 
+#### Now building
+
+**[OpenBot](https://openbots.prajvalarora.com):** open software for the machines you already own. OpenCAM turns a part file into a simulated, checked program for desktop 5-axis CNC, and OpenArm connects industrial arms to ROS 2 and Isaac Sim. Both are in private testing.
+
 #### Robotics
 
 - **[dobot-opta-plc-automation](https://github.com/RoboX2020/dobot-opta-plc-automation):** four Dobot arms, two conveyors and IR box detection run by an Arduino Opta PLC, with vision sorting. Team build, shown live in May 2026. I wrote the PLC-to-robot communication.
